@@ -19,3 +19,4 @@ app.use("/api/productos", require("./routes/product.routes"));
 app.listen(3000, () => {
     console.log("Servidor backend corriendo en puerto 3000");
 });
+

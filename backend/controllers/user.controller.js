@@ -36,7 +36,15 @@ exports.login = async (req, res) => {
             { expiresIn: "1d" }
         );
 
-        res.json({ token });
+        res.json({ 
+            message: "Login Exitoso.",
+            token,
+            usuario:{
+                id: usuario.id,
+                nombre: usuario.nombre,
+                correo: usuario.correo,
+            }
+         });
     } catch (e) {
         res.status(500).json({ error: e.message });
     }
